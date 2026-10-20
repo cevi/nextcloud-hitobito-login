@@ -69,7 +69,7 @@ msgid ""
 "- **Block unknown users** Users not fiting a role/group mapping can be "
 "blocked from accessing nextcloud\n"
 "- **Automatic group removal** A user can be automatically removed from "
-"nextcloud groups if the mapping no longer applies\n"
+"nextcloud groups assigned by this app if the mapping no longer applies\n"
 "\n"
 "This application and its developers are not affiliated with, endorsed by, or "
 "associated with Puzzle ITC (the developers of hitobito). All trademarks and "
@@ -129,7 +129,7 @@ msgstr ""
 
 #. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:251
 #: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:242
-msgid "Automatically remove groups from user"
+msgid "Remove groups assigned by this app when the mapping no longer applies"
 msgstr ""
 
 #. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:257
