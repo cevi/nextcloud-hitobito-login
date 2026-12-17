@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Nextcloud 3.14159\n"
 "Report-Msgid-Bugs-To: translations\\@example.com\n"
-"POT-Creation-Date: 2026-04-21 21:04+0200\n"
+"POT-Creation-Date: 2026-12-11 00:04+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -76,165 +76,294 @@ msgid ""
 "copyrights belong to their respective owners."
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:34
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:43
 msgid "Base-URL is required"
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:36
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:45
 msgid "Base-URL is not a valid URL"
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:39
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:48
 msgid "Client-ID is required"
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:42
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:51
 msgid "Client-Secret is required"
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:45
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:54
 msgid "Login-Button text is required"
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:60
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:69
 msgid "Group is required"
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:63
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:82
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:72
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:91
 msgid "Role is required"
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:79
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:88
 msgid "Event is required"
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:138
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:172
 msgid "Settings saved successfully"
 msgstr ""
 
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:143
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:177
 msgid "Failed to save settings"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:195
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:191
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:242
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:238
 msgid "General"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:197
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:193
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:244
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:240
 msgid "General options regarding the login with hitobito"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:204
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:195
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:251
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:242
 msgid "Automatically remove groups from user"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:210
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:197
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:257
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:244
 msgid "Block users without a mapped group/role match"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:216
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:199
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:263
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:246
 msgid "Search for existing users by email"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:223
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:201
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:270
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:248
 msgid "Enable event mapping (needs event_participations scope)"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:233
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:203
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:280
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:250
 msgid "Use hitobito as default login"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:239
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:205
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:286
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:252
 msgid "Base-URL"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:244
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:207
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:291
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:254
 msgid "Client-ID"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:249
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:209
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:296
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:256
 msgid "Client-Secret"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:254
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:211
-msgid "Login-Button text"
-msgstr ""
-
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:260
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:213
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:309
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:258
 msgid "Group mapping"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:262
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:215
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:311
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:260
 msgid ""
 "In this section the mapping between group/role combination with an existing "
 "Nextcloud group can be done"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:275
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:217
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:324
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:262
 msgid "Hitobito-Group"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:280
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:219
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:329
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:264
 msgid "Hitobito-Role"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:286
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:221
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:237
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:335
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:266
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:282
 msgid "Groups to map to"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:288
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:223
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:239
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:337
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:268
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:284
 msgid "Remove mapping"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:299
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:306
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:299
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:306
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:225
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:227
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:241
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:243
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:348
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:355
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:348
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:355
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:270
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:272
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:286
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:288
 msgid "Add new mapping"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:313
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:229
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:362
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:274
 msgid "Event mapping"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:315
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:231
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:364
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:276
 msgid ""
 "In this section the mapping between event/role combination with an existing "
 "Nextcloud group can be done"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:328
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:233
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:377
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:278
 msgid "Hitobito-Event"
 msgstr ""
 
-#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:333
-#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:235
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:382
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:280
 msgid "Hitobito-Event-Role"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:339
+msgid "Nextcloud default"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:340
+msgid "CeviDB"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:341
+msgid "MiData"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:342
+msgid "Custom"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:410
+msgid "The image could not be processed."
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:134
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:420
+msgid "Login button"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:136
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:422
+msgid ""
+"Customise the label and appearance of the hitobito login button on the login "
+"page"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:144
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:424
+msgid "Login-Button text"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:149
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:426
+msgid "Style"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:176
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:428
+msgid "Background color"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:196
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:430
+msgid "Font color"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:207
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:432
+msgid "Padding (px)"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:239
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:434
+msgid "Change icon"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:240
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:436
+msgid "Select icon"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:250
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:438
+msgid "Remove icon"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:258
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:440
+msgid "PNG, JPEG, GIF, WebP or SVG. The icon is displayed left of the label."
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:271
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:442
+msgid "Icon size (px)"
+msgstr ""
+
+#. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/LoginButtonSettings.vue:278
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:444
+msgid "Preview"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonIcon.js:83
+msgid "Unsupported image type. Allowed types are PNG, JPEG, GIF, WebP and SVG."
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonIcon.js:90
+msgid "The image must not be larger than {size} MB."
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonIcon.js:102
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonIcon.js:107
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonIcon.js:127
+msgid "The file is not a valid image."
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonIcon.js:121
+msgid "The image is too large. Please use a smaller or simpler image."
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonStyle.js:11
+msgid "Top"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonStyle.js:12
+msgid "Right"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonStyle.js:13
+msgid "Bottom"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonStyle.js:14
+msgid "Left"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonStyle.js:89
+msgid "Background color must be a hex color like #0082c9"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonStyle.js:93
+msgid "Text color must be a hex color like #ffffff"
+msgstr ""
+
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonStyle.js:99
+#: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/src/utils/loginButtonStyle.js:110
+msgid "Must be a whole number between {min} and {max}"
 msgstr ""

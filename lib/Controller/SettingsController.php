@@ -29,8 +29,14 @@ class SettingsController extends Controller {
 		$generalSettings = $this->request->getParam('general_settings');
 		$groupMappings = $this->request->getParam('group_mappings');
 		$eventMappings = $this->request->getParam('event_mappings');
+		$loginButtonStyle = $this->request->getParam('login_button_style');
 
 		$success = $this->settingsService->saveGeneralSettings($generalSettings);
+		if (!$success) {
+			return new JSONResponse(['success' => false]);
+		}
+
+		$success = $this->settingsService->saveLoginButtonStyle($loginButtonStyle);
 		if (!$success) {
 			return new JSONResponse(['success' => false]);
 		}

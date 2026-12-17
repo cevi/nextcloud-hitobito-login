@@ -13,6 +13,12 @@ import NcSettingsSelectGroup from '@nextcloud/vue/components/NcSettingsSelectGro
 import NcTextField from '@nextcloud/vue/components/NcTextField'
 import Minus from 'vue-material-design-icons/Minus.vue'
 import Plus from 'vue-material-design-icons/Plus.vue'
+import LoginButtonSettings from './LoginButtonSettings.vue'
+import {
+	getLoginButtonStyleErrors,
+	isCustomLoginButtonStyle,
+	LOGIN_BUTTON_CUSTOM_VALIDATORS,
+} from '../utils/loginButtonStyle.js'
 
 import '@nextcloud/dialogs/style.css'
 
@@ -22,6 +28,7 @@ const myAppName = ref('')
 const generalSettings = ref()
 const groupMappings = ref()
 const eventMappings = ref()
+const loginButtonStyle = ref()
 
 let saveSettingsTimeout
 
@@ -88,6 +95,28 @@ const eventMappingsErrors = computed(() => {
 	return errors
 })
 
+/**
+ * The custom values are always sent to the server, so they are kept when switching between presets.
+ * If a preset is active, invalid (hidden) custom values are replaced by the last saved ones.
+ *
+ * @return {object} the login button style to send to the server
+ */
+function getLoginButtonStylePayload() {
+	const payload = { ...loginButtonStyle.value }
+
+	if (!isCustomLoginButtonStyle(payload)) {
+		for (const [key, isValid] of Object.entries(
+			LOGIN_BUTTON_CUSTOM_VALIDATORS,
+		)) {
+			if (!isValid(payload[key])) {
+				payload[key] = initialState.login_button_style[key]
+			}
+		}
+	}
+
+	return payload
+}
+
 function addGroupMapping() {
 	groupMappings.value.push({
 		group: '',
@@ -126,6 +155,8 @@ async function saveSettings() {
 			Object.keys(generalSettingsErrors.value).length > 0
 			|| Object.keys(groupMappingsErrors.value).length > 0
 			|| Object.keys(eventMappingsErrors.value).length > 0
+			|| Object.keys(getLoginButtonStyleErrors(loginButtonStyle.value)).length
+				> 0
 		) {
 			return
 		}
@@ -134,6 +165,7 @@ async function saveSettings() {
 			general_settings: generalSettings.value,
 			group_mappings: groupMappings.value,
 			event_mappings: eventMappings.value,
+			login_button_style: getLoginButtonStylePayload(),
 		})
 
 		if (response.data.success) {
@@ -182,11 +214,24 @@ watch(
 	{ deep: true },
 )
 
+watch(
+	loginButtonStyle,
+	(_, oldLoginButtonStyle) => {
+		if (oldLoginButtonStyle === undefined) {
+			return
+		}
+
+		debouncedSaveSettings()
+	},
+	{ deep: true },
+)
+
 onMounted(() => {
 	myAppName.value = appName
 	generalSettings.value = { ...initialState.general_settings }
 	groupMappings.value = [...initialState.group_mappings]
 	eventMappings.value = [...initialState.event_mappings]
+	loginButtonStyle.value = { ...initialState.login_button_style }
 })
 </script>
 
@@ -251,12 +296,14 @@ onMounted(() => {
 				:label="t(myAppName, 'Client-Secret')"
 				:error="!!generalSettingsErrors.client_secret"
 				:helperText="generalSettingsErrors.client_secret" />
-			<NcTextField
-				v-model="generalSettings.login_button_text"
-				:label="t(myAppName, 'Login-Button text')"
-				:error="!!generalSettingsErrors.login_button_text"
-				:helperText="generalSettingsErrors.login_button_text" />
 		</NcSettingsSection>
+
+		<LoginButtonSettings
+			v-if="generalSettings && loginButtonStyle"
+			v-model="loginButtonStyle"
+			v-model:label="generalSettings.login_button_text"
+			:presets="initialState.login_button_presets"
+			:labelError="generalSettingsErrors.login_button_text" />
 
 		<NcSettingsSection
 			:name="t(myAppName, 'Group mapping')"
@@ -311,7 +358,7 @@ onMounted(() => {
 		</NcSettingsSection>
 
 		<NcSettingsSection
-			v-if="generalSettings.options.includes('enable_event_mapping')"
+			v-if="generalSettings?.options.includes('enable_event_mapping')"
 			:name="t(myAppName, 'Event mapping')"
 			:description="
 				t(

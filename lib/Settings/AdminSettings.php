@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace OCA\HitobitoLogin\Settings;
 
 use OCA\HitobitoLogin\AppInfo\Application;
+use OCA\HitobitoLogin\Service\SettingsService;
 use OCP\AppFramework\Http\TemplateResponse;
 use OCP\AppFramework\Services\IInitialState;
 use OCP\IAppConfig;
@@ -27,6 +28,7 @@ class AdminSettings implements ISettings {
 		private IAppConfig $appConfig,
 		private IURLGenerator $urlGenerator,
 		private IInitialState $initialStateService,
+		private SettingsService $settingsService,
 	) {
 	}
 
@@ -40,6 +42,8 @@ class AdminSettings implements ISettings {
 			'general_settings' => $generalSettings,
 			'group_mappings' => $groupMappings,
 			'event_mappings' => $eventMappings,
+			'login_button_style' => $this->settingsService->getLoginButtonStyle(),
+			'login_button_presets' => SettingsService::LOGIN_BUTTON_PRESETS,
 		]);
 
 		Util::addScript(Application::APP_ID, Application::APP_ID . '-settings-admin');

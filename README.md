@@ -42,8 +42,22 @@ The general settings section of the configuration consists of the following fiel
     - This field has to be populated with the client-id of the hitobito oauth-token. See [Hitobito OAuth-Token](#hitobito-oauth-token) for explanation how to create the token.
 - Input-Field: `Client-Secret`
     - This field needs to be populated with the client-secret of the same hitobito oauth-token as is used with the id.
-- Input-Field: `Login-Button Text`
+
+### Login button
+In this section the hitobito login button on the Nextcloud login page can be customised.
+- Input-Field: `Login-Button text`
     - Here the text of the login button on the nextcloud login page can be adjusted.
+- Radio-Buttons: `Style`
+    - `Nextcloud default`: The button is displayed like any other alternative login button.
+    - `CeviDB`, `MiData`: Predefined styles matching the hitobito instances [CeviDB](https://db.cevi.ch) and [MiData](https://db.scout.ch).
+    - `Custom`: Shows the following fields to define the style yourself.
+        - Color-Pickers: `Background color` and `Font color`
+        - Input-Fields: `Padding (px)` with `Top`, `Right`, `Bottom` and `Left`
+            - Between 0 and 64 pixels
+        - Buttons: `Select icon` / `Change icon` and `Remove icon`
+            - An image (PNG, JPEG, GIF, WebP or SVG, max. 2 MB) can be selected, which is displayed left of the label. The image is validated in the browser, raster images larger than 128px are scaled down and the result is stored as data-url (max. 100 KB) in the app config.
+        - Input-Field: `Icon size (px)`
+            - Width and height of the (square) icon area, between 8 and 64 pixels. The image is scaled to fit while keeping its aspect ratio.
 
 ### Group mapping
 Group mappings enable automatic group assignment to users logging in via the hitobito login functionality. This allows for close permission integration between the two applications. Mappings can be added by using the `Add new mapping` button on the bottom left of the page.
