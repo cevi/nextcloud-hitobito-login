@@ -24,27 +24,27 @@
     "@nextcloud/axios": "^2.6.0",
     "@nextcloud/dialogs": "^7.5.0",
     "@nextcloud/initial-state": "^3.0.0",
-    "@nextcloud/l10n": "^3.4.1",
-    "@nextcloud/vue": "^9.14.1",
-    "vue": "^3.5.45",
+    "@nextcloud/l10n": "^3.5.0",
+    "@nextcloud/vue": "^9.15.0",
+    "vue": "^3.5.47",
     "vue-material-design-icons": "^5.4.0"
   },
   "devDependencies": {
     "@nextcloud/browserslist-config": "^3.1.2",
-    "@nextcloud/eslint-config": "^9.0.1",
+    "@nextcloud/eslint-config": "^9.1.0",
     "@nextcloud/prettier-config": "^1.2.0",
     "@nextcloud/stylelint-config": "^3.2.2",
     "@nextcloud/vite-config": "^2.5.4",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "prettier": "^3.9.10",
-    "vite": "^7.3.7"
+    "prettier": "^3.10.3",
+    "vite": "^7.3.8"
   },
   "engines": {
     "node": "^24.0.0",
     "npm": "^11.0.0"
   },
   "volta": {
-    "node": "24.22.2"
+    "node": "24.24.0"
   }
 }
