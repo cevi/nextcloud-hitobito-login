@@ -31,10 +31,12 @@ templates/
 composer.json
 composer.lock
 
+# JS
+pnpm-lock.yaml
+
 # individual files
 screenshots/
 img/
 cache/
 build/
 *.md
-

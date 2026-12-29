@@ -20,8 +20,6 @@ import {
 	LOGIN_BUTTON_CUSTOM_VALIDATORS,
 } from '../utils/loginButtonStyle.js'
 
-import '@nextcloud/dialogs/style.css'
-
 const initialState = loadState(appName, 'admin_settings_state')
 
 const myAppName = ref('')

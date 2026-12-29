@@ -100,6 +100,12 @@ Each mapping contains the following three fields:
 <img src="./img/event_mapping_example.png" title="Event mapping example" alt="Event mapping example" style="display: block; margin: auto; width: 100%;"/>
 
 ## Development Guide
+### Setup
+The required versions of Node.js, pnpm and PHP are managed with [mise](https://mise.jdx.dev):
+1. Install the tools: `mise install`
+2. Install the dependencies: `pnpm install` and `composer install`
+3. Build the frontend: `pnpm run build`
+
 ### Documentation for developers:
 - General documentation and tutorials: https://nextcloud.com/developer
 - Technical documentation: https://docs.nextcloud.com/server/latest/developer_manual
