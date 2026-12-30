@@ -353,9 +353,9 @@ class ProvisioningService {
 			}
 		}
 
-		if (version_compare($userAppVersion, '1.3.0', '<')) {
+		if (version_compare($userAppVersion, '2.0.0', '<')) {
 			$this->logger->info(
-				self::class . ' - migrating {user} from {userAppVersion} to 1.3.0',
+				self::class . ' - migrating {user} from {userAppVersion} to 2.0.0',
 				[
 					'app' => Application::APP_ID,
 					'user' => $user->getUID(),

@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Migrated user values to the new user config API
 - Group memberships assigned by the app are now tracked and removed when the mapping no longer applies.
   Memberships assigned by other means (administrator, LDAP, other apps) are never removed.
-  - **Upgrading from version 1.2.x or earlier:**
+  - **Upgrading from version 1.3.x or earlier:**
     - Older versions did not record which memberships were assigned by the app.
       Upon the upgrade, all current group memberships of users who logged in through this app are recorded as
       assigned by the app, except for groups whose memberships cannot be changed by the app (e.g. LDAP).
