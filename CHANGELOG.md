@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Updated dependencies
+- Move to pnpm and mise
 
 ## [1.2.3] - 2026-11-05
 

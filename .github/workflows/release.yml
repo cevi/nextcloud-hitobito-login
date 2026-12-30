@@ -81,26 +81,32 @@ jobs:
         runs-on: ubuntu-latest
         permissions:
             contents: read
+        env:
+            # PHP is provided by setup-php, as mise would compile it from source on Linux
+            MISE_DISABLE_TOOLS: php
         steps:
             -   name: Checkout
                 uses: actions/checkout@v7
 
-            -   name: Extract Node version
-                run: |
-                    NODE_VERSION=$(node -p "require('./package.json').volta.node")
-                    echo "NODE_VERSION=$NODE_VERSION" >> $GITHUB_ENV
+            -   name: Setup Node.js and pnpm
+                uses: jdx/mise-action@v5
 
-            -   name: Setup Node.js
-                uses: actions/setup-node@v7
+            -   name: Get pnpm store directory
+                id: pnpm-store
+                run: echo "dir=$(pnpm store path)" >> $GITHUB_OUTPUT
+
+            -   name: Cache JS dependencies
+                uses: actions/cache@v6
                 with:
-                    node-version: ${{ env.NODE_VERSION }}
-                    cache: 'npm'
+                    path: ${{ steps.pnpm-store.outputs.dir }}
+                    key: ${{ runner.os }}-pnpm-${{ hashFiles('pnpm-lock.yaml') }}
+                    restore-keys: ${{ runner.os }}-pnpm-
 
             -   name: Install dependencies
-                run: npm ci
+                run: pnpm install --frozen-lockfile
 
             -   name: Run lint
-                run: npm run lint
+                run: pnpm run lint
 
     lint-php:
         runs-on: ubuntu-latest
@@ -141,23 +147,28 @@ jobs:
             contents: read
         env:
             COMPOSER_NO_DEV: 1
+            # PHP is provided by setup-php, as mise would compile it from source on Linux
+            MISE_DISABLE_TOOLS: php
         steps:
             -   name: Checkout
                 uses: actions/checkout@v7
 
-            -   name: Extract Node version
-                run: |
-                    NODE_VERSION=$(node -p "require('./package.json').volta.node")
-                    echo "NODE_VERSION=$NODE_VERSION" >> $GITHUB_ENV
+            -   name: Setup Node.js and pnpm
+                uses: jdx/mise-action@v5
 
-            -   name: Setup Node.js
-                uses: actions/setup-node@v7
+            -   name: Get pnpm store directory
+                id: pnpm-store
+                run: echo "dir=$(pnpm store path)" >> $GITHUB_OUTPUT
+
+            -   name: Cache JS dependencies
+                uses: actions/cache@v6
                 with:
-                    node-version: ${{ env.NODE_VERSION }}
-                    cache: 'npm'
+                    path: ${{ steps.pnpm-store.outputs.dir }}
+                    key: ${{ runner.os }}-pnpm-${{ hashFiles('pnpm-lock.yaml') }}
+                    restore-keys: ${{ runner.os }}-pnpm-
 
             -   name: Install JS dependencies
-                run: npm ci
+                run: pnpm install --frozen-lockfile
 
             -   name: Setup PHP
                 uses: shivammathur/setup-php@v2
@@ -179,7 +190,7 @@ jobs:
                 run: composer install --no-progress
 
             -   name: Build JS
-                run: npm run build
+                run: pnpm run build
 
             -   name: Adjust app-info version
                 run: |
